@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Libertinus+Sans:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+    integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+    <title>Portfolio - Olamide David Onafuwa</title>
+</head>
+<body>
+    <nav>
+        <div class="left">
+            <a href="/">Olamide David Onafuwa</a>
+        </div>
+        <div class="right">
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer">
+                <i class="fa-brands fa-github"></i>
+                <span>Github</span>
+            </a>
+            <a href="http://linkedin.com" target="_blank" rel="noopener noreferrer">
+                <i class="fa-brands fa-linkedin"></i>
+                <span>LinkedIn</span>
+            </a>
+            <a href="mailto:OlamideOnafuwad@gmail.com">
+                <i class="fa-solid fa-envelope"></i>
+                <span>Email</span>
+            </a>
+            <a href="projects.html">
+                <i class="fa-solid fa-diagram-project"></i>
+                <span>Projects</span>
+            </a>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <div class="text">
+                <h2>Hi, I'm David Onafuwa</h2>
+                <p>I am a recent graduate from the University of Maryland with a Bachelor degree in Information Science, specializing in Data and technical support, Cybersecurity,Data analysis and problem solving. I am passionate about leveraging technology to create efficient, secure, and user friendly solutions.</p>
+                <div class="links">
+                    <a href="#skills"><i class="fa-solid fa-code"></i><span>Skills</span></a>
+                    <a href="projects.html"><i class="fa-solid fa-diagram-project"></i><span>Projects</span></a>
+                    <a href="#contact"><i class="fa-solid fa-envelope"></i><span>Contact</span></a>
+                </div>
+            </div>
+            <div class="headshot">
+                <img src="OO.jpeg" alt="Olamide David Onafuwa headshot">
+            </div>
+        </section>
+
+        <!-- Skills -->
+        <section id="skills" class="skills-section">
+            <h2>Skills</h2>
+            <div class="text">Python, SQL, VBA, HTML, MySQL, Microsoft Dynamics, Oracle, SAP, JIRA, Confluence, SharePoint, ServiceNow, Data Analysis, Cybersecurity, IT Systems Administration</div>
+            <div class="cells">
+                <div class="cell"><img src="python.png" alt="Python"><span>Python</span></div>
+                <div class="cell"><img src="Sql.png" alt="SQL"><span>SQL</span></div>
+                <div class="cell"><img src="VBA.png" alt="VBA"><span>VBA</span></div>
+                <div class="cell"><img src="html.png" alt="HTML"><span>HTML</span></div>
+            </div>
+        </section>
+
+        <!-- Resume Summary -->
+        <section class="skills-section">
+            <h2>Certifications</h2>
+            <ul class="certifications-list">
+                <li>AWS Academy Graduate - AWS Academy Cloud Foundations</li>
+                <li>Cybersecurity: CompTIA Security+ & CYSA+</li>
+                <li>Introduction to Data Analytics</li>
+                <li>Excel for Data Analysis</li>
+                <li>Introduction to Networking and Cloud Computing</li>
+                <li>Microsoft SQL Foundations</li>
+            </ul>
+        </section>
+
+        <!-- Education -->
+        <section class="skills-section">
+            <h2>Education</h2>
+            <div class="text">
+                <strong>Bachelor of Science in Information Science</strong> University of Maryland, College Park Graduate (GPA 3.57) <br>
+                Relevant Courses: Object Oriented Programming, User-Centered Design, Data Science Techniques, Database Design Modelling, Tech Infrastructure Architecture and Web Application and Scraping.<br><br>
+            </div>
+        </section>
+
+        <!-- Work Experience -->
+        <section class="skills-section">
+            <h2>Work Experience</h2>
+            <div class="text">
+                <p><strong>Teaching Assistant</strong> - University of Maryland (Aug 2024–May 2025)<br>
+                    Enhanced student understanding of Network Infrastructure Engineering, troubleshooting Cisco issues.</p>
+            
+                    <p><strong>Intern</strong> - Trails Fellowship (June 2024–September 2024)<br>
+                    Conducted research on the application of audio and embedding technologies to train AI models to assist individuals with disabilities in the hiring process.</p>
+            
+                    <p><strong>Developer Associate</strong> - AngioWave (May 2023–Dec 2023)<br>
+                    Worked closely with an AI-powered diagnostic system to improve the accuracy of angiogram analysis for cardiovascular assessment.</p>
+            
+                    <p><strong>Dining Room Attendant</strong> - Asbury Methodist Village (2021–2023)<br>
+                    Provided exceptional dining service to residents, ensuring a welcoming and friendly environment. Worked with nurses and kitchen staff to deliver meals efficiently, addressing special dietary needs and requests. Built rapport with residents, enhancing their dining experience and overall satisfaction.</p>
+            </div>
+        </section>
+
+        <!-- Testimony -->
+        <section class="skills-section">
+            <h2>Professional Statement</h2>
+            <div class="text">I believe in creating innovative, secure, and user-focused technology solutions that make a meaningful impact on people's lives.</div>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact" class="contact-section">
+            <h2>Contact</h2>
+            <div class="group">
+                <div class="text">Feel free to reach out for collaborations, opportunities, or just to connect.</div>
+                <form>
+                    <label for="name">Name</label>
+                    <input type="text" id="name">
+                    <label for="Email">Email</label>
+                    <input type="email" id="Email">
+                    <label for="Message">Message</label>
+                    <textarea id="Message" cols="30" rows="10"></textarea>
+                    <button type="submit">Send Message</button>
+                </form>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
